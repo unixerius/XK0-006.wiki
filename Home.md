@@ -4,7 +4,7 @@ The lab exercises in this repository are part of a sixteen-week training [taught
 
 It goes without saying that these labs by themselves _will not be_ enough to prepare someone for the XK0-004 exam. They are meant as exercises, next to studying from a book and/or getting taught by a teacher. 
 
-In class, we use Bresnahan and Blum's prep guide, [https://www.wiley.com/en-us/CompTIA+Linux%2B+Study+Guide%3A+Exam+XK0+004%2C+4th+Edition-p-9781119556039](published via Sybex).
+In class, we use Bresnahan and Blum's prep guide, [published via Sybex](https://www.wiley.com/en-us/CompTIA+Linux%2B+Study+Guide%3A+Exam+XK0+004%2C+4th+Edition-p-9781119556039).
 
 
 # Structure of the training and labs
